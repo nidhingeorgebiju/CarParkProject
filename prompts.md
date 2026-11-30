@@ -1,29 +1,29 @@
 # prompts
 
-im trying to build a carpark management system in java by myself dont give me the code just explain how to start and what classes i should make first
+1. im trying to build a carpark management system in java can you explain how to do it and what classes i should make first
 
-how do i make a class in java and what is encapsulation like why do i need private variables and public getters explain simply
+2. how to make a class in java and how to do encapsulation like private variables and getters can you explain it to me
 
-can you explain this() constructor chaining like how do i call another constructor in the same class dont write my code just show basic concept
+3. how to do constructor chaining using this() to call another constructor in the same class explain it to me
 
-whats the diffrence between method overloading and overriding in java explain simple so i can do it myself
+4. how to do method overloading and overriding in java whats the diffrence explain it to me simply
 
-how does varargs work in java like if i want to pass multiple cars into one method how does the loop work
+5. how to do varargs in java to pass multiple cars in a method can you explain how to do it
 
-how do i make an interface in java what does it do and why not just use a normal class
+6. how to make an interface in java like for billing and how to implement it explain it to me
 
-how to make child class inherit from parent class using extends and how do i use super() to call parent constructor
+7. how to do inheritance using extends and how to use super() to call parent constructor explain it to me
 
-whats the diffrence between checked and unchecked exception in java and how to create my own custom exception like CarParkFullException
+8. how to make my own custom exception like CarParkFullException in java explain how to do it
 
-can enum have fields and methods in java how do i store things like rates inside an enum
+9. how to make an enum with fields and methods to store parking rates explain it to me
 
-what is defensive copying in java why do i need it for Date explain simply without solving my assignment
+10. how to do defensive copying in java for Date explain why its needed and how to do it
 
-what is a java record and how is it diffrent from normal class
+11. how to use java record for tickets explain what it is and how to do it
 
-how to filter a list using stream and lambda in java explain the syntax so i can filter by zone
+12. how to filter a list with streams and lambdas by parking zone explain how to do it
 
-what is sealed class in java and why use permits keyword
+13. how to use sealed class with permits keyword in java explain it to me
 
-here is the code i wrote for my class [paste code] dont rewrite it for me just tell me my mistakes and how i can fix it
+14. can you check my code and explain where i made mistakes and how to fix it
