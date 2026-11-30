@@ -30,4 +30,4 @@
 
 15. in my generateDailyReport method how do i use StringBuilder append instead of plus operator for building the report string explain why its better
 
-16. here is the code i wrote for my classes [paste code] can you check if my encapsulation and polymorphism follow clean OOP design and explain where i can improve
+16. can you check the code i wrote for my classes to see if my encapsulation and polymorphism follow clean OOP design and explain where i can improve
